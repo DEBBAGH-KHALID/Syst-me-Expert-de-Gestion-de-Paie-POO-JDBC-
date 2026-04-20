@@ -18,7 +18,7 @@ public abstract class Employe implements Ipaye {
     }
 
     public int getAnciennete() {
-        return (int) ChronoUnit.YEARS.between(DateEmbauche, LocalDate.now());
+        return LocalDate.now().getYear() - DateEmbauche.getYear();
     }
 
     public String getDepartement() {
